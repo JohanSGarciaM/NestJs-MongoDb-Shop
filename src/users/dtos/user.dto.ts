@@ -5,15 +5,15 @@ export class CreateUserDto {
   @IsString()
   @IsEmail()
   @ApiProperty({ description: 'the email of user' })
-  readonly email: string;
+  readonly email!: string;
 
   @IsString()
   @IsNotEmpty()
   @Length(6)
-  readonly password: string;
+  readonly password!: string;
 
   @IsNotEmpty()
-  readonly role: string;
+  readonly role!: string;
 }
 
 export class UpdateUserDto extends PartialType(CreateUserDto) {}

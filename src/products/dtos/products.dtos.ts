@@ -11,24 +11,24 @@ export class CreateProductDto {
   @IsString()
   @IsNotEmpty()
   @ApiProperty({ description: `product's name` })
-  readonly name: string;
+  readonly name!: string;
 
   @IsString()
   @IsNotEmpty()
-  readonly description: string;
+  readonly description!: string;
 
   @IsNumber()
   @IsNotEmpty()
   @IsPositive()
-  readonly price: number;
+  readonly price!: number;
 
   @IsNumber()
   @IsNotEmpty()
-  readonly stock: number;
+  readonly stock!: number;
 
   @IsUrl()
   @IsNotEmpty()
-  readonly image: string;
+  readonly image!: string;
 }
 
 export class UpdateProductDto extends PartialType(CreateProductDto) {}
